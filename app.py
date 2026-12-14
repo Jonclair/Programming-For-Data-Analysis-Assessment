@@ -1,5 +1,3 @@
-# Hypertension Patterns Explorer - a decision-support and EDUCATION tool for UK primary care staff.
-# It describes patterns in a dataset of 5,000 patients. It is NOT a diagnostic or risk-prediction tool.
 import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
@@ -8,7 +6,7 @@ import streamlit as st
 
 st.set_page_config(page_title="Hypertension Patterns Explorer", page_icon="🩺", layout="wide")
 
-# ------------------------------------------------------------------ constants
+# constants
 DATA_FILE = "hypertension_clean.csv"      # produced by the notebook (Section 5)
 
 # Friendly name -> column, and the order categories should appear in
@@ -38,7 +36,7 @@ NUMERIC = {"Age (years)": "Age", "BMI": "BMI", "Waist (cm)": "Waist_Circumferenc
 ORANGE, GREY, BLUE = "#e8833a", "#9aa5b1", "#2c6fbb"
 
 
-# ------------------------------------------------------------------ data and helpers
+# data and helpers
 @st.cache_data
 def load_data():
     data = pd.read_csv(DATA_FILE)
